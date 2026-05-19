@@ -16,7 +16,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/%E2%97%86%20PORTFOLIO-niharika--portfolio-C8B89A?style=for-the-badge&labelColor=1A1714)](https://niharikaa077-create.github.io/niharika-portfolio/)
+[![Live Site](https://img.shields.io/badge/%E2%97%86%20LIVE%20SITE-niharika--portfolio--iota.vercel.app-C8B89A?style=for-the-badge&labelColor=1A1714)](https://niharika-portfolio-iota.vercel.app)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niharikaaa123/)
 &nbsp;
@@ -147,7 +147,7 @@ M.Arch thesis at Arizona State University explored **architecture as a tool for 
 
 <div align="center">
 
-[![niharika-portfolio](https://img.shields.io/badge/%E2%97%86%20niharika--portfolio-Full%20Portfolio%20%7C%20Resume%20%7C%20Thesis%20%7C%20Selected%20Works-C8B89A?style=flat-square&labelColor=1A1714)](https://github.com/niharikaa077-create/niharika-portfolio)
+[![Live Site](https://img.shields.io/badge/%E2%97%86%20Live%20Site-niharika--portfolio--iota.vercel.app-C8B89A?style=flat-square&labelColor=1A1714)](https://niharika-portfolio-iota.vercel.app)&nbsp;&nbsp;[![GitHub Repo](https://img.shields.io/badge/GitHub-niharika--portfolio-9A9490?style=flat-square&labelColor=1A1714&logo=github)](https://github.com/niharikaa077-create/niharika-portfolio)
 
 </div>
 
@@ -170,7 +170,7 @@ Dubai  ·  Arizona  ·  Delhi  ·  2025
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/%E2%97%86%20Live%20Portfolio-niharikaa077--create.github.io-C8B89A?style=flat-square&labelColor=1A1714)](https://niharikaa077-create.github.io/niharika-portfolio/)
+[![Live Site](https://img.shields.io/badge/%E2%97%86%20Live%20Site-niharika--portfolio--iota.vercel.app-C8B89A?style=flat-square&labelColor=1A1714)](https://niharika-portfolio-iota.vercel.app)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-niharikaaa123-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niharikaaa123/)
 &nbsp;
